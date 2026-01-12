@@ -1,0 +1,16 @@
+
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/cache
+/storage/framework/sessions
+/storage/framework/testing
+/storage/framework/views
+/.git
+/.github
+/.vscode
+.env
+.env.backup
+.env.production
